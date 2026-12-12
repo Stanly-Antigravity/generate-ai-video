@@ -10,4 +10,6 @@ Suggested topics: `ai-video`, `remotion`, `threejs`, `text-to-speech`, `gemini`,
 
 The repository name is a public label; existing plugin/skill IDs remain `amirho3einai-clips` for compatibility.
 
-Publication status: prepared locally; remote repository creation and push are not completed. Original code licensing must be established before claiming an open-source license. See RIGHTS.md.
+Repository: https://github.com/Stanly-Antigravity/generate-ai-video
+
+Publication status: source published on the main branch. Original code licensing must be established before claiming an open-source license. See RIGHTS.md.
