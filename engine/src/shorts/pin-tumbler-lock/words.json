@@ -1,0 +1,817 @@
+[
+  {
+    "text": "چرا",
+    "startMs": 180,
+    "endMs": 560
+  },
+  {
+    "text": "کلیدی",
+    "startMs": 560,
+    "endMs": 880
+  },
+  {
+    "text": "که",
+    "startMs": 880,
+    "endMs": 1060
+  },
+  {
+    "text": "داخل",
+    "startMs": 1060,
+    "endMs": 1520
+  },
+  {
+    "text": "قفل",
+    "startMs": 1520,
+    "endMs": 1940
+  },
+  {
+    "text": "جا",
+    "startMs": 1940,
+    "endMs": 2260
+  },
+  {
+    "text": "میشه",
+    "startMs": 2260,
+    "endMs": 2920
+  },
+  {
+    "text": "لزوماً",
+    "startMs": 2920,
+    "endMs": 3500
+  },
+  {
+    "text": "بازش",
+    "startMs": 3500,
+    "endMs": 3880
+  },
+  {
+    "text": "نمی",
+    "startMs": 3880,
+    "endMs": 4100
+  },
+  {
+    "text": "کنه",
+    "startMs": 4100,
+    "endMs": 4400
+  },
+  {
+    "text": "؟",
+    "startMs": 4720,
+    "endMs": 4760
+  },
+  {
+    "text": "فرض",
+    "startMs": 5500,
+    "endMs": 5760
+  },
+  {
+    "text": "کن",
+    "startMs": 5760,
+    "endMs": 6000
+  },
+  {
+    "text": "برای",
+    "startMs": 6000,
+    "endMs": 6220
+  },
+  {
+    "text": "در",
+    "startMs": 6220,
+    "endMs": 6520
+  },
+  {
+    "text": "خونت",
+    "startMs": 6520,
+    "endMs": 7040
+  },
+  {
+    "text": "یک",
+    "startMs": 7040,
+    "endMs": 7380
+  },
+  {
+    "text": "قفل",
+    "startMs": 7380,
+    "endMs": 7720
+  },
+  {
+    "text": "میسازی",
+    "startMs": 7720,
+    "endMs": 8080
+  },
+  {
+    "text": "یک",
+    "startMs": 9440,
+    "endMs": 9800
+  },
+  {
+    "text": "مغزی",
+    "startMs": 9800,
+    "endMs": 10140
+  },
+  {
+    "text": "داخل",
+    "startMs": 10140,
+    "endMs": 10560
+  },
+  {
+    "text": "بدنه",
+    "startMs": 10560,
+    "endMs": 10840
+  },
+  {
+    "text": "می‌گذاری",
+    "startMs": 10840,
+    "endMs": 11280
+  },
+  {
+    "text": "که",
+    "startMs": 11280,
+    "endMs": 11380
+  },
+  {
+    "text": "با",
+    "startMs": 11380,
+    "endMs": 11660
+  },
+  {
+    "text": "چرخیدنش",
+    "startMs": 11660,
+    "endMs": 12700
+  },
+  {
+    "text": "زبانه",
+    "startMs": 12700,
+    "endMs": 13060
+  },
+  {
+    "text": "یه",
+    "startMs": 13060,
+    "endMs": 13180
+  },
+  {
+    "text": "در",
+    "startMs": 13180,
+    "endMs": 13460
+  },
+  {
+    "text": "حرکت",
+    "startMs": 13460,
+    "endMs": 13860
+  },
+  {
+    "text": "کنه",
+    "startMs": 13860,
+    "endMs": 14000
+  },
+  {
+    "text": "اما",
+    "startMs": 14540,
+    "endMs": 14700
+  },
+  {
+    "text": "اینتوری",
+    "startMs": 14700,
+    "endMs": 15200
+  },
+  {
+    "text": "هر",
+    "startMs": 15200,
+    "endMs": 15500
+  },
+  {
+    "text": "چیزی",
+    "startMs": 15500,
+    "endMs": 15820
+  },
+  {
+    "text": "بتم",
+    "startMs": 15820,
+    "endMs": 16160
+  },
+  {
+    "text": "مغزی",
+    "startMs": 16160,
+    "endMs": 16480
+  },
+  {
+    "text": "رو",
+    "startMs": 16480,
+    "endMs": 16640
+  },
+  {
+    "text": "به",
+    "startMs": 16640,
+    "endMs": 16820
+  },
+  {
+    "text": "چرخونه",
+    "startMs": 16820,
+    "endMs": 17600
+  },
+  {
+    "text": "در",
+    "startMs": 17600,
+    "endMs": 17920
+  },
+  {
+    "text": "باز",
+    "startMs": 17920,
+    "endMs": 18240
+  },
+  {
+    "text": "میشه",
+    "startMs": 18240,
+    "endMs": 18480
+  },
+  {
+    "text": "؟",
+    "startMs": 18680,
+    "endMs": 18720
+  },
+  {
+    "text": "پس",
+    "startMs": 19820,
+    "endMs": 20040
+  },
+  {
+    "text": "بین",
+    "startMs": 20040,
+    "endMs": 20420
+  },
+  {
+    "text": "بدنه",
+    "startMs": 20420,
+    "endMs": 20780
+  },
+  {
+    "text": "و",
+    "startMs": 20780,
+    "endMs": 20960
+  },
+  {
+    "text": "مغزی",
+    "startMs": 20960,
+    "endMs": 21620
+  },
+  {
+    "text": "چند",
+    "startMs": 21620,
+    "endMs": 22000
+  },
+  {
+    "text": "جفت",
+    "startMs": 22000,
+    "endMs": 22360
+  },
+  {
+    "text": "پین",
+    "startMs": 22360,
+    "endMs": 22620
+  },
+  {
+    "text": "می‌گذاری",
+    "startMs": 22620,
+    "endMs": 22960
+  },
+  {
+    "text": "بلای",
+    "startMs": 23480,
+    "endMs": 23860
+  },
+  {
+    "text": "هر",
+    "startMs": 23860,
+    "endMs": 24100
+  },
+  {
+    "text": "جفتم",
+    "startMs": 24100,
+    "endMs": 24560
+  },
+  {
+    "text": "یک",
+    "startMs": 24560,
+    "endMs": 24860
+  },
+  {
+    "text": "فنر",
+    "startMs": 24860,
+    "endMs": 25220
+  },
+  {
+    "text": "قرار",
+    "startMs": 25220,
+    "endMs": 25560
+  },
+  {
+    "text": "میدی.",
+    "startMs": 25560,
+    "endMs": 25860
+  },
+  {
+    "text": "فنرها",
+    "startMs": 26180,
+    "endMs": 26840
+  },
+  {
+    "text": "پینها",
+    "startMs": 26840,
+    "endMs": 27200
+  },
+  {
+    "text": "رو",
+    "startMs": 27200,
+    "endMs": 27360
+  },
+  {
+    "text": "پاین",
+    "startMs": 27360,
+    "endMs": 27740
+  },
+  {
+    "text": "فشار",
+    "startMs": 27740,
+    "endMs": 28140
+  },
+  {
+    "text": "میدن.",
+    "startMs": 28140,
+    "endMs": 28600
+  },
+  {
+    "text": "حالا",
+    "startMs": 28860,
+    "endMs": 29240
+  },
+  {
+    "text": "بعضی",
+    "startMs": 29240,
+    "endMs": 29620
+  },
+  {
+    "text": "پینها",
+    "startMs": 29620,
+    "endMs": 30100
+  },
+  {
+    "text": "از",
+    "startMs": 30100,
+    "endMs": 30380
+  },
+  {
+    "text": "مرز",
+    "startMs": 30380,
+    "endMs": 30740
+  },
+  {
+    "text": "بین",
+    "startMs": 30740,
+    "endMs": 31060
+  },
+  {
+    "text": "مغزی",
+    "startMs": 31060,
+    "endMs": 31480
+  },
+  {
+    "text": "و",
+    "startMs": 31480,
+    "endMs": 31680
+  },
+  {
+    "text": "بدنه",
+    "startMs": 31680,
+    "endMs": 32060
+  },
+  {
+    "text": "رد",
+    "startMs": 32060,
+    "endMs": 32340
+  },
+  {
+    "text": "میشن",
+    "startMs": 32340,
+    "endMs": 32680
+  },
+  {
+    "text": "و",
+    "startMs": 32920,
+    "endMs": 33060
+  },
+  {
+    "text": "جلوی",
+    "startMs": 33060,
+    "endMs": 33440
+  },
+  {
+    "text": "چرخش",
+    "startMs": 33440,
+    "endMs": 33880
+  },
+  {
+    "text": "رو",
+    "startMs": 33880,
+    "endMs": 34080
+  },
+  {
+    "text": "میگیرن.",
+    "startMs": 34080,
+    "endMs": 34600
+  },
+  {
+    "text": "کلید",
+    "startMs": 36080,
+    "endMs": 36400
+  },
+  {
+    "text": "رو",
+    "startMs": 36400,
+    "endMs": 36540
+  },
+  {
+    "text": "وارد",
+    "startMs": 36540,
+    "endMs": 36920
+  },
+  {
+    "text": "می‌کنی.",
+    "startMs": 36920,
+    "endMs": 37400
+  },
+  {
+    "text": "پستی",
+    "startMs": 37660,
+    "endMs": 37980
+  },
+  {
+    "text": "و",
+    "startMs": 37980,
+    "endMs": 38040
+  },
+  {
+    "text": "بلندی‌های",
+    "startMs": 38040,
+    "endMs": 38680
+  },
+  {
+    "text": "کلید",
+    "startMs": 38680,
+    "endMs": 39260
+  },
+  {
+    "text": "هر",
+    "startMs": 39260,
+    "endMs": 39560
+  },
+  {
+    "text": "جفت",
+    "startMs": 39560,
+    "endMs": 39960
+  },
+  {
+    "text": "پین",
+    "startMs": 39960,
+    "endMs": 40200
+  },
+  {
+    "text": "رو",
+    "startMs": 40200,
+    "endMs": 40380
+  },
+  {
+    "text": "تا",
+    "startMs": 40380,
+    "endMs": 40580
+  },
+  {
+    "text": "ارتفاع",
+    "startMs": 40580,
+    "endMs": 41140
+  },
+  {
+    "text": "متفاوتی",
+    "startMs": 41140,
+    "endMs": 41940
+  },
+  {
+    "text": "بالا",
+    "startMs": 41940,
+    "endMs": 42240
+  },
+  {
+    "text": "میبرن.",
+    "startMs": 42240,
+    "endMs": 42680
+  },
+  {
+    "text": "اما",
+    "startMs": 43020,
+    "endMs": 43220
+  },
+  {
+    "text": "نکته",
+    "startMs": 43220,
+    "endMs": 43580
+  },
+  {
+    "text": "اینجاست.",
+    "startMs": 43580,
+    "endMs": 44240
+  },
+  {
+    "text": "بالا",
+    "startMs": 44520,
+    "endMs": 44860
+  },
+  {
+    "text": "رفتن",
+    "startMs": 44860,
+    "endMs": 45260
+  },
+  {
+    "text": "پینها",
+    "startMs": 45260,
+    "endMs": 45860
+  },
+  {
+    "text": "کافی",
+    "startMs": 45860,
+    "endMs": 46300
+  },
+  {
+    "text": "نیست.",
+    "startMs": 46300,
+    "endMs": 46800
+  },
+  {
+    "text": "محل",
+    "startMs": 47080,
+    "endMs": 47460
+  },
+  {
+    "text": "اتصال",
+    "startMs": 47460,
+    "endMs": 48080
+  },
+  {
+    "text": "هر",
+    "startMs": 48080,
+    "endMs": 48320
+  },
+  {
+    "text": "دو",
+    "startMs": 48320,
+    "endMs": 48520
+  },
+  {
+    "text": "پین",
+    "startMs": 48520,
+    "endMs": 48800
+  },
+  {
+    "text": "باید",
+    "startMs": 48800,
+    "endMs": 49260
+  },
+  {
+    "text": "دقیقاً",
+    "startMs": 49260,
+    "endMs": 49800
+  },
+  {
+    "text": "روی",
+    "startMs": 49800,
+    "endMs": 50180
+  },
+  {
+    "text": "مرز",
+    "startMs": 50180,
+    "endMs": 50600
+  },
+  {
+    "text": "مغزی",
+    "startMs": 50600,
+    "endMs": 51000
+  },
+  {
+    "text": "و",
+    "startMs": 51000,
+    "endMs": 51240
+  },
+  {
+    "text": "بدنه",
+    "startMs": 51240,
+    "endMs": 51580
+  },
+  {
+    "text": "قرار",
+    "startMs": 51580,
+    "endMs": 51880
+  },
+  {
+    "text": "بگیره.",
+    "startMs": 51880,
+    "endMs": 52420
+  },
+  {
+    "text": "اگر",
+    "startMs": 52740,
+    "endMs": 53060
+  },
+  {
+    "text": "حتا",
+    "startMs": 53060,
+    "endMs": 53380
+  },
+  {
+    "text": "یکی",
+    "startMs": 53380,
+    "endMs": 53780
+  },
+  {
+    "text": "بالاتر",
+    "startMs": 53780,
+    "endMs": 54320
+  },
+  {
+    "text": "یا",
+    "startMs": 54320,
+    "endMs": 54500
+  },
+  {
+    "text": "پاینتر",
+    "startMs": 54500,
+    "endMs": 55040
+  },
+  {
+    "text": "بمونه",
+    "startMs": 55040,
+    "endMs": 55620
+  },
+  {
+    "text": "مغزی",
+    "startMs": 55620,
+    "endMs": 56060
+  },
+  {
+    "text": "گیر",
+    "startMs": 56060,
+    "endMs": 56380
+  },
+  {
+    "text": "می",
+    "startMs": 56380,
+    "endMs": 56420
+  },
+  {
+    "text": "کنه.",
+    "startMs": 56420,
+    "endMs": 56880
+  },
+  {
+    "text": "کلید",
+    "startMs": 57160,
+    "endMs": 57520
+  },
+  {
+    "text": "درست",
+    "startMs": 57520,
+    "endMs": 58260
+  },
+  {
+    "text": "همار",
+    "startMs": 58260,
+    "endMs": 58560
+  },
+  {
+    "text": "و",
+    "startMs": 58560,
+    "endMs": 58720
+  },
+  {
+    "text": "هم",
+    "startMs": 58720,
+    "endMs": 58980
+  },
+  {
+    "text": "زمان",
+    "startMs": 58980,
+    "endMs": 59300
+  },
+  {
+    "text": "هم",
+    "startMs": 59300,
+    "endMs": 59460
+  },
+  {
+    "text": "ردیف",
+    "startMs": 59460,
+    "endMs": 59820
+  },
+  {
+    "text": "می",
+    "startMs": 59820,
+    "endMs": 59880
+  },
+  {
+    "text": "کنه.",
+    "startMs": 59880,
+    "endMs": 60240
+  },
+  {
+    "text": "حالا",
+    "startMs": 60480,
+    "endMs": 60800
+  },
+  {
+    "text": "مغزی",
+    "startMs": 60800,
+    "endMs": 61200
+  },
+  {
+    "text": "می",
+    "startMs": 61200,
+    "endMs": 61340
+  },
+  {
+    "text": "چرخ",
+    "startMs": 61340,
+    "endMs": 61940
+  },
+  {
+    "text": "و",
+    "startMs": 61940,
+    "endMs": 62200
+  },
+  {
+    "text": "زبان",
+    "startMs": 62200,
+    "endMs": 62480
+  },
+  {
+    "text": "عقب",
+    "startMs": 62480,
+    "endMs": 63020
+  },
+  {
+    "text": "میره.",
+    "startMs": 63020,
+    "endMs": 63440
+  },
+  {
+    "text": "پس",
+    "startMs": 63680,
+    "endMs": 64060
+  },
+  {
+    "text": "راز",
+    "startMs": 64060,
+    "endMs": 64440
+  },
+  {
+    "text": "قفل",
+    "startMs": 64440,
+    "endMs": 64980
+  },
+  {
+    "text": "جاشدن",
+    "startMs": 64980,
+    "endMs": 65620
+  },
+  {
+    "text": "کلید",
+    "startMs": 65620,
+    "endMs": 66120
+  },
+  {
+    "text": "نیست.",
+    "startMs": 66120,
+    "endMs": 66560
+  },
+  {
+    "text": "دقیق",
+    "startMs": 66820,
+    "endMs": 67380
+  },
+  {
+    "text": "بودن",
+    "startMs": 67380,
+    "endMs": 67720
+  },
+  {
+    "text": "ارتفاع",
+    "startMs": 67720,
+    "endMs": 68540
+  },
+  {
+    "text": "دندونه",
+    "startMs": 68540,
+    "endMs": 69080
+  },
+  {
+    "text": "هاشه.",
+    "startMs": 69080,
+    "endMs": 69580
+  }
+]

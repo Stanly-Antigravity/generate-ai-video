@@ -1,0 +1,218 @@
+[
+  {
+    "shot": 1,
+    "word": 0,
+    "frame": 5,
+    "text": "چرا",
+    "angle": "wide",
+    "action": "Whole lock and wrong key enter the frame; attempt fails."
+  },
+  {
+    "shot": 2,
+    "word": 7,
+    "frame": 88,
+    "text": "لزوماً",
+    "angle": "high",
+    "action": "Show the red blocking driver pin, retaining the whole assembly."
+  },
+  {
+    "shot": 3,
+    "word": 12,
+    "frame": 165,
+    "text": "فرض",
+    "angle": "wide",
+    "action": "Housing appears as the basic lock is constructed."
+  },
+  {
+    "shot": 4,
+    "word": 20,
+    "frame": 283,
+    "text": "یک",
+    "angle": "side",
+    "action": "Plug slides into housing; pins not installed yet."
+  },
+  {
+    "shot": 5,
+    "word": 28,
+    "frame": 381,
+    "text": "زبانه",
+    "angle": "high",
+    "action": "Cam turns and pulls the bolt back in the unprotected mechanism."
+  },
+  {
+    "shot": 6,
+    "word": 33,
+    "frame": 436,
+    "text": "اما",
+    "angle": "wide",
+    "action": "Demonstrate why the unprotected plug turns freely."
+  },
+  {
+    "shot": 7,
+    "word": 42,
+    "frame": 528,
+    "text": "در",
+    "angle": "side",
+    "action": "Bolt retracts again; transition into the protective mechanism."
+  },
+  {
+    "shot": 8,
+    "word": 46,
+    "frame": 595,
+    "text": "پس",
+    "angle": "high",
+    "action": "Install pin stacks one after another into their chambers."
+  },
+  {
+    "shot": 9,
+    "word": 53,
+    "frame": 671,
+    "text": "پین",
+    "angle": "medium",
+    "action": "Emphasize upper and lower pin colors, in the full cutaway."
+  },
+  {
+    "shot": 10,
+    "word": 55,
+    "frame": 704,
+    "text": "بلای",
+    "angle": "high",
+    "action": "Springs lower onto the driver pins."
+  },
+  {
+    "shot": 11,
+    "word": 62,
+    "frame": 785,
+    "text": "فنرها",
+    "angle": "side",
+    "action": "Springs push the pin pairs down."
+  },
+  {
+    "shot": 12,
+    "word": 68,
+    "frame": 866,
+    "text": "حالا",
+    "angle": "high",
+    "action": "Illuminate the shear boundary as pins cross it."
+  },
+  {
+    "shot": 13,
+    "word": 74,
+    "frame": 932,
+    "text": "مغزی",
+    "angle": "medium",
+    "action": "One blocking pin bridges the body and plug."
+  },
+  {
+    "shot": 14,
+    "word": 79,
+    "frame": 988,
+    "text": "و",
+    "angle": "side",
+    "action": "A slight blocked rotation attempt stops at the same pin."
+  },
+  {
+    "shot": 15,
+    "word": 84,
+    "frame": 1082,
+    "text": "کلید",
+    "angle": "wide",
+    "action": "Insert a key smoothly from the left."
+  },
+  {
+    "shot": 16,
+    "word": 88,
+    "frame": 1130,
+    "text": "پستی",
+    "angle": "high",
+    "action": "The tooth profile lifts each key pin by a different amount."
+  },
+  {
+    "shot": 17,
+    "word": 94,
+    "frame": 1199,
+    "text": "پین",
+    "angle": "medium",
+    "action": "Show one pin pair following its tooth height."
+  },
+  {
+    "shot": 18,
+    "word": 101,
+    "frame": 1291,
+    "text": "اما",
+    "angle": "wide",
+    "action": "Pause the attempted rotation: raising pins alone is insufficient."
+  },
+  {
+    "shot": 19,
+    "word": 109,
+    "frame": 1412,
+    "text": "محل",
+    "angle": "high",
+    "action": "Light the join between each upper and lower pin."
+  },
+  {
+    "shot": 20,
+    "word": 115,
+    "frame": 1478,
+    "text": "دقیقاً",
+    "angle": "side",
+    "action": "Thin cyan shear line crosses the aligned joins."
+  },
+  {
+    "shot": 21,
+    "word": 123,
+    "frame": 1582,
+    "text": "اگر",
+    "angle": "medium",
+    "action": "Wrong key leaves one pin too high, highlighted red."
+  },
+  {
+    "shot": 22,
+    "word": 130,
+    "frame": 1669,
+    "text": "مغزی",
+    "angle": "high",
+    "action": "Plug remains blocked; no impossible rotation."
+  },
+  {
+    "shot": 23,
+    "word": 134,
+    "frame": 1715,
+    "text": "کلید",
+    "angle": "wide",
+    "action": "Replace with correct key and align all five joins."
+  },
+  {
+    "shot": 24,
+    "word": 144,
+    "frame": 1814,
+    "text": "حالا",
+    "angle": "high",
+    "action": "Plug, key and key pins rotate; driver pins stay in housing."
+  },
+  {
+    "shot": 25,
+    "word": 149,
+    "frame": 1866,
+    "text": "زبان",
+    "angle": "side",
+    "action": "Follow cam and bolt retracting horizontally."
+  },
+  {
+    "shot": 26,
+    "word": 152,
+    "frame": 1910,
+    "text": "پس",
+    "angle": "wide",
+    "action": "Pull back to complete working lock."
+  },
+  {
+    "shot": 27,
+    "word": 158,
+    "frame": 2005,
+    "text": "دقیق",
+    "angle": "high",
+    "action": "Return to opening composition and the key profile, preparing a visual loop."
+  }
+]

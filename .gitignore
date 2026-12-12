@@ -1,0 +1,22 @@
+engine/node_modules/
+engine/whisper/
+engine/out/
+engine/.voice-profiles/
+engine/.setup-ready.json
+engine/.plugin-version
+tools/voice/node_modules/
+.remotion/
+**/download.lock
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Personal/sample media are intentionally kept local.
+engine/public/
+engine/src/shorts/pin-tumbler-lock/voice-notes.md
+engine/src/shorts/pin-tumbler-lock/transcription-raw.json
+engine/src/shorts/pin-tumbler-lock/words-microsoft.json
+engine/scripts/transcribe-lock.mjs
+tools/voice/generate-lock.cjs
